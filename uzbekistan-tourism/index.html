@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visit Uzbekistan - Discover the Silk Road Gem</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-mosque"></i>
+                <span>Visit Uzbekistan</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#experiences">Experiences</a></li>
+                <li><a href="#practical-info">Practical Info</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="language-selector">
+                <select id="language">
+                    <option value="en">English</option>
+                    <option value="uz">O'zbek</option>
+                    <option value="ru">Русский</option>
+                    <option value="fr">Français</option>
+                    <option value="de">Deutsch</option>
+                    <option value="es">Español</option>
+                    <option value="zh">中文</option>
+                    <option value="ar">العربية</option>
+                </select>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 data-translate="hero_title">Discover the Magic of Uzbekistan</h1>
+            <p data-translate="hero_subtitle">Where Ancient Silk Road Meets Modern Hospitality</p>
+            <div class="hero-buttons">
+                <a href="#destinations" class="btn btn-primary" data-translate="explore_btn">Explore Destinations</a>
+                <a href="#practical-info" class="btn btn-secondary" data-translate="plan_trip_btn">Plan Your Trip</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="stats">
+        <div class="container">
+            <div class="stat-item">
+                <i class="fas fa-history"></i>
+                <h3>2500+</h3>
+                <p>Years of History</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>150+</h3>
+                <p>Tourist Attractions</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-hotel"></i>
+                <h3>500+</h3>
+                <p>Hotels & Resorts</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-plane-arrival"></i>
+                <h3>2M+</h3>
+                <p>Annual Tourists</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Destinations -->
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-translate="destinations_title">Top Destinations</h2>
+                <p data-translate="destinations_subtitle">Explore the most beautiful cities and landmarks</p>
+            </div>
+            <div class="destinations-grid">
+                <div class="destination-card" data-city="samarkand">
+                    <div class="card-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-monument"></i>
+                        </div>
+                        <div class="card-badge">Most Popular</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Samarkand</h3>
+                        <p>Crossroads of Cultures</p>
+                        <div class="highlights">
+                            <span><i class="fas fa-check"></i> Registan Square</span>
+                            <span><i class="fas fa-check"></i> Shah-i-Zinda</span>
+                            <span><i class="fas fa-check"></i> Bibi-Khanym Mosque</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-city="bukhara">
+                    <div class="card-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-archway"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Bukhara</h3>
+                        <p>Living Museum City</p>
+                        <div class="highlights">
+                            <span><i class="fas fa-check"></i> Po-i-Kalyan Complex</span>
+                            <span><i class="fas fa-check"></i> Ark Fortress</span>
+                            <span><i class="fas fa-check"></i> Sitorai Mokhi Khosa</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-city="khiva">
+                    <div class="card-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-fort"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Khiva</h3>
+                        <p>Open-Air Museum</p>
+                        <div class="highlights">
+                            <span><i class="fas fa-check"></i> Itchan Kala</span>
+                            <span><i class="fas fa-check"></i> Kalta Minor</span>
+                            <span><i class="fas fa-check"></i> Kunya Ark</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+
+                <div class="destination-card" data-city="tashkent">
+                    <div class="card-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-city"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Tashkent</h3>
+                        <p>Modern Capital</p>
+                        <div class="highlights">
+                            <span><i class="fas fa-check"></i> Amir Timur Square</span>
+                            <span><i class="fas fa-check"></i> Chorsu Bazaar</span>
+                            <span><i class="fas fa-check"></i> Metro Stations</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiences -->
+    <section id="experiences" class="experiences">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-translate="experiences_title">Unique Experiences</h2>
+                <p data-translate="experiences_subtitle">Immerse yourself in Uzbek culture and traditions</p>
+            </div>
+            <div class="experiences-grid">
+                <div class="experience-card">
+                    <div class="icon-box">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Culinary Journey</h3>
+                    <p>Taste authentic Plov, Shashlik, and traditional bread from local tandoors</p>
+                </div>
+                <div class="experience-card">
+                    <div class="icon-box">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Craft Workshops</h3>
+                    <p>Learn traditional ceramics, silk weaving, and miniature painting</p>
+                </div>
+                <div class="experience-card">
+                    <div class="icon-box">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3>Cultural Shows</h3>
+                    <p>Enjoy traditional music, dance performances, and folklore festivals</p>
+                </div>
+                <div class="experience-card">
+                    <div class="icon-box">
+                        <i class="fas fa-camel"></i>
+                    </div>
+                    <h3>Desert Adventures</h3>
+                    <p>Experience camel rides and yurt stays in the Kyzylkum Desert</p>
+                </div>
+                <div class="experience-card">
+                    <div class="icon-box">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Mountain Trekking</h3>
+                    <p>Explore the stunning landscapes of Chatkal and Gissar mountains</p>
+                </div>
+                <div class="experience-card">
+                    <div class="icon-box">
+                        <i class="fas fa-train"></i>
+                    </div>
+                    <h3>Silk Road Tours</h3>
+                    <p>Travel by high-speed train through ancient caravan routes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Practical Information -->
+    <section id="practical-info" class="practical-info">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-translate="practical_info_title">Practical Information</h2>
+                <p data-translate="practical_info_subtitle">Everything you need to know before your trip</p>
+            </div>
+            <div class="info-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="visa">Visa Requirements</button>
+                    <button class="tab-btn" data-tab="transport">Transportation</button>
+                    <button class="tab-btn" data-tab="accommodation">Accommodation</button>
+                    <button class="tab-btn" data-tab="currency">Currency & Costs</button>
+                    <button class="tab-btn" data-tab="safety">Safety & Health</button>
+                </div>
+                <div class="tab-content">
+                    <div class="tab-pane active" id="visa">
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <i class="fas fa-passport"></i>
+                                <h3>E-Visa System</h3>
+                                <p>Citizens of 90+ countries can apply for e-visa online within 3 days</p>
+                                <a href="#" class="link">Apply Now →</a>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-stamp"></i>
+                                <h3>Visa-Free Travel</h3>
+                                <p>Many countries enjoy visa-free entry for up to 30-60 days</p>
+                                <a href="#" class="link">Check Eligibility →</a>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-clock"></i>
+                                <h3>Processing Time</h3>
+                                <p>Standard e-visa: 3 working days | Urgent: 24 hours</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="transport">
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <i class="fas fa-train"></i>
+                                <h3>High-Speed Rail</h3>
+                                <p>Afrosiyob train connects Tashkent-Samarkand-Bukhara in comfort</p>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-plane"></i>
+                                <h3>Domestic Flights</h3>
+                                <p>Quick connections between major cities via Uzbekistan Airways</p>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-taxi"></i>
+                                <h3>Local Transport</h3>
+                                <p>Yandex Taxi app works nationwide. Affordable and convenient</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="accommodation">
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <i class="fas fa-hotel"></i>
+                                <h3>Luxury Hotels</h3>
+                                <p>International chains: Hilton, Hyatt, Lotte in major cities</p>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-home"></i>
+                                <h3>Boutique Hotels</h3>
+                                <p>Traditional courtyard hotels in restored historic buildings</p>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-bed"></i>
+                                <h3>Guest Houses</h3>
+                                <p>Authentic homestays with local families for cultural immersion</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="currency">
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <i class="fas fa-money-bill-wave"></i>
+                                <h3>Currency</h3>
+                                <p>Uzbek Som (UZS). ATMs widely available in cities</p>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-credit-card"></i>
+                                <h3>Cards Accepted</h3>
+                                <p>Visa/MasterCard accepted in hotels, restaurants, shops</p>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-wallet"></i>
+                                <h3>Daily Budget</h3>
+                                <p>Budget: $30-50 | Mid-range: $70-120 | Luxury: $150+</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="safety">
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <h3>Safety Rating</h3>
+                                <p>One of the safest countries in Central Asia for tourists</p>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-user-md"></i>
+                                <h3>Healthcare</h3>
+                                <p>Good medical facilities in major cities. Travel insurance recommended</p>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-phone"></i>
+                                <h3>Emergency Numbers</h3>
+                                <p>Police: 102 | Ambulance: 103 | Fire: 101 | Tourist Police: +998 71 200 0999</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services & Support -->
+    <section class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Tourist Support Services</h2>
+                <p>We ensure your comfort throughout your journey</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-item">
+                    <i class="fas fa-headset"></i>
+                    <h3>24/7 Helpline</h3>
+                    <p>Multi-language support hotline for tourists</p>
+                    <p class="phone">+998 71 200 0999</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <h3>Tourist Information Centers</h3>
+                    <p>Located in all major cities and airports</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-wifi"></i>
+                    <h3>Free Tourist WiFi</h3>
+                    <p>Available at key tourist spots and public areas</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-language"></i>
+                    <h3>Guide Services</h3>
+                    <p>Certified guides speaking 15+ languages</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Plan Your Trip</h2>
+                <p>Get personalized itinerary recommendations</p>
+            </div>
+            <div class="contact-wrapper">
+                <form class="contact-form" id="tripForm">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" required placeholder="Your name">
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" required placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" placeholder="+1 234 567 8900">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Travel Dates</label>
+                            <input type="text" placeholder="MM/YYYY - MM/YYYY">
+                        </div>
+                        <div class="form-group">
+                            <label>Number of Travelers</label>
+                            <select>
+                                <option>1</option>
+                                <option>2</option>
+                                <option>3-5</option>
+                                <option>6-10</option>
+                                <option>10+</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Interests</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox"> History & Culture</label>
+                            <label><input type="checkbox"> Food & Cuisine</label>
+                            <label><input type="checkbox"> Adventure</label>
+                            <label><input type="checkbox"> Photography</label>
+                            <label><input type="checkbox"> Shopping</label>
+                            <label><input type="checkbox"> Nature</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Your Message</label>
+                        <textarea rows="4" placeholder="Tell us about your travel preferences..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Send Inquiry</button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-box">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email Us</h3>
+                        <p>info@visituzbekistan.uz</p>
+                        <p>tourism@gov.uz</p>
+                    </div>
+                    <div class="info-box">
+                        <i class="fas fa-phone-alt"></i>
+                        <h3>Call Us</h3>
+                        <p>+998 71 200 0999</p>
+                        <p>Toll-free: 1050</p>
+                    </div>
+                    <div class="info-box">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Visit Us</h3>
+                        <p>State Committee for Tourism Development</p>
+                        <p>Tashkent, Uzbekistan</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>About Uzbekistan Tourism</h4>
+                    <p>Discover the heart of the Silk Road. Uzbekistan offers an unforgettable journey through history, culture, and hospitality.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#experiences">Experiences</a></li>
+                        <li><a href="#practical-info">Travel Info</a></li>
+                        <li><a href="#">Tour Packages</a></li>
+                        <li><a href="#">Events Calendar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">E-Visa Application</a></li>
+                        <li><a href="#">Flight Schedule</a></li>
+                        <li><a href="#">Hotel Booking</a></li>
+                        <li><a href="#">Tour Guides</a></li>
+                        <li><a href="#">Travel Insurance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for travel tips and special offers</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 State Committee for Tourism Development of Uzbekistan. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
